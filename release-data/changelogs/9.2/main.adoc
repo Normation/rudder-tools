@@ -1,5 +1,167 @@
 = Change logs for Rudder 9.2==  Rudder 9.2.0.alpha1 (2026-07-20)
 
+==  Rudder 9.2.2 (2026-12-03)
+
+=== Changes
+
+
+==== Packaging
+
+* Add an optional include for mcp
+    (https://issues.rudder.io/issues/30264[#30264])
+
+==== Web - Compliance & node report
+
+* Rework recent changes on rule page
+    (https://issues.rudder.io/issues/30096[#30096])
+
+==== Miscellaneous
+
+* bump rudder-elm-library version to 0.2.6 in rudder
+    (https://issues.rudder.io/issues/30137[#30137])
+
+==== Architecture - ADR
+
+* ADR for enum representations
+    (https://issues.rudder.io/issues/29784[#29784])
+
+==== Documentation
+
+* Update setup dev environment documentation
+    (https://issues.rudder.io/issues/29968[#29968])
+
+==== Architecture - Code maintenance
+
+* Add tests to display date functions
+    (https://issues.rudder.io/issues/30138[#30138])
+
+=== Bug fixes
+
+==== Packaging
+
+* Fixed: merge _typos.toml and typos.toml into a single file
+    (https://issues.rudder.io/issues/30289[#30289])
+* Fixed: bump openssl to 3.5.10
+    (https://issues.rudder.io/issues/30285[#30285])
+* Fixed: webapp non-root: fix sudo configuration
+    (https://issues.rudder.io/issues/30245[#30245])
+* Fixed: fix ugly typo in rudder server sudo configuration
+    (https://issues.rudder.io/issues/30172[#30172])
+* Fixed: rudder relayd postinstall change permissions on /var/rudder/configuration-repository/shared-files and it can fails silently
+    (https://issues.rudder.io/issues/30250[#30250])
+
+==== Miscellaneous
+
+* Fixed: webapp non-root: fix /opt/rudder/etc/rudder-web.properties.d in postinst
+    (https://issues.rudder.io/issues/30119[#30119])
+* Fixed: Add a dedicated archive right for import/export API
+    (https://issues.rudder.io/issues/30229[#30229])
+* Fixed: Links on security benchmarks pie charts are broken
+    (https://issues.rudder.io/issues/30179[#30179])
+* Fixed: Assigning other rights to administrator leads to any_right in xml and a warning
+    (https://issues.rudder.io/issues/29924[#29924])
+* Fixed: Add a dedicated archive right for import/export API
+    (https://issues.rudder.io/issues/30229[#30229])
+* Fixed: Plugins blocking access to other plugins right to their shared menu 
+    (https://issues.rudder.io/issues/30185[#30185])
+* Fixed: Thread.stop() is unsupported on JVM 20+
+    (https://issues.rudder.io/issues/29553[#29553])
+* Fixed: If the listing of installed packages fails, the update campaigns never ends
+    (https://issues.rudder.io/issues/30118[#30118])
+
+==== Web - Technique editor
+
+* Fixed: Techniques editor resources tab should allow view of methods
+    (https://issues.rudder.io/issues/30294[#30294])
+
+==== Web - Config management
+
+* Fixed: Cannot save/update large directive in 9.2
+    (https://issues.rudder.io/issues/30271[#30271])
+* Fixed: We should specify the inherit mode of global property in overridden tooltip
+    (https://issues.rudder.io/issues/30199[#30199])
+
+==== Web - Compliance & node report
+
+* Fixed: Inconsistencies in rules changes
+    (https://issues.rudder.io/issues/30267[#30267])
+
+==== Web - Transverse
+
+* Fixed: sudo crashes on debian 13 when called without env vars
+    (https://issues.rudder.io/issues/30269[#30269])
+* Fixed: Archive import ignore group hidden properties
+    (https://issues.rudder.io/issues/30153[#30153])
+
+==== Web - UI & UX
+
+* Fixed: Rudder menu has inconsistent CSS in sections
+    (https://issues.rudder.io/issues/30176[#30176])
+* Fixed: after modifying the name of an API account, the corresponding change log concatenates the old and new name in the title
+    (https://issues.rudder.io/issues/30139[#30139])
+* Fixed: Upon creation of an API account with no secret token, the instructions to create the token are misleading
+    (https://issues.rudder.io/issues/30142[#30142])
+
+==== Architecture - Code maintenance
+
+* Fixed: Unused elm imports in groups app
+    (https://issues.rudder.io/issues/30224[#30224])
+
+==== Module - secedit
+
+* Fixed: A newline in a server-supplied value writes arbitrary directives
+    (https://issues.rudder.io/issues/29384[#29384])
+
+==== Documentation
+
+* Fixed: Wrong path in relay api doc
+    (https://issues.rudder.io/issues/30213[#30213])
+* Fixed: Documentation of parameters mentions old overridable instead of inheritMode 
+    (https://issues.rudder.io/issues/30201[#30201])
+* Fixed: /nodes/{nodeId}/inheritedProperties response json structure in api documentation is wrong
+    (https://issues.rudder.io/issues/30081[#30081])
+
+==== Module - system-updates
+
+* Fixed: Add a specification of the system-updates reports
+    (https://issues.rudder.io/issues/29853[#29853])
+
+==== Generic methods
+
+* Fixed: Cannot install new packages on debian like systems
+    (https://issues.rudder.io/issues/30008[#30008])
+
+==== Web - Maintenance
+
+* Fixed: Properties of subgroup does not show full hierarchy
+    (https://issues.rudder.io/issues/30006[#30006])
+* Fixed: global properties are referred to as global parameters in change logs
+    (https://issues.rudder.io/issues/30088[#30088])
+
+==== Web - Nodes & inventories
+
+* Fixed: Inventories for not accepted nodes accumulate in /var/rudder/inventories/incoming
+    (https://issues.rudder.io/issues/29796[#29796])
+
+==== Performance and scalability
+
+* Fixed: In JS evaluation we used an  I/O in the zio pure thread pool
+    (https://issues.rudder.io/issues/30146[#30146])
+
+==== Architecture - Dependencies
+
+* Fixed: Remove fast-uri override in package.json
+    (https://issues.rudder.io/issues/30122[#30122])
+
+==== Techniques
+
+* Fixed: Regression : MOTD standard technique not working anymore on Windows
+    (https://issues.rudder.io/issues/30014[#30014])
+
+=== Release notes
+
+This is a bug fix release in the 9.2 series and therefore all installations of 9.2.x should be upgraded when possible. When we release a new version of Rudder it has been thoroughly tested, and we consider the release enterprise-ready for deployment.
+
 ==  Rudder 9.2.1 (2026-11-04)
 
 === Changes
