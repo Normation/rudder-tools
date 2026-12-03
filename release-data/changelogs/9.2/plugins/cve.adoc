@@ -1,5 +1,26 @@
 = Changelogs for Rudder plugin cve 9.2.\* versions
 
+== cve-9.2.2-2.14 (2026-12-03)
+
+=== Changes
+
+
+==== Miscellaneous
+
+* Vulnerability score of node take into account old (unused) kernel
+    (https://issues.rudder.io/issues/29436[#29436])
+
+=== Bug fixes
+
+==== Miscellaneous
+
+* Fixed: cve and system-updates plugin block users with one right defined
+    (https://issues.rudder.io/issues/30186[#30186])
+
+=== Release notes
+
+This is a bug fix release in the 9.2 series and therefore all installations of 9.2.x should be upgraded when possible. When we release a new version of Rudder it has been thoroughly tested, and we consider the release enterprise-ready for deployment.
+
 == cve-9.2.1-2.14 (2026-11-04)
 
 === Changes
