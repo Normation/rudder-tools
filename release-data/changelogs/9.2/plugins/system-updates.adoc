@@ -1,5 +1,36 @@
 = Changelogs for Rudder plugin system-updates 9.2.\* versions
 
+== system-updates-9.2.2-1.18 (2026-12-03)
+
+=== Changes
+
+
+==== Miscellaneous
+
+* bump rudder-elm-library version to 0.2.6 in system-updates
+    (https://issues.rudder.io/issues/30158[#30158])
+* Dev environment documentation
+    (https://issues.rudder.io/issues/30003[#30003])
+* Make the Windows technique use the F# module runner
+    (https://issues.rudder.io/issues/30111[#30111])
+
+=== Bug fixes
+
+==== Miscellaneous
+
+* Fixed: Filtered csv file entryname has missing suffix _
+    (https://issues.rudder.io/issues/30226[#30226])
+* Fixed: cve and system-updates plugin block users with one right defined
+    (https://issues.rudder.io/issues/30186[#30186])
+* Fixed: export button on the System updates page is not always displayed, the width zone is incorrect
+    (https://issues.rudder.io/issues/29892[#29892])
+* Fixed: Export CSV doesn't include node with no updates and on success
+    (https://issues.rudder.io/issues/30108[#30108])
+
+=== Release notes
+
+This is a bug fix release in the 9.2 series and therefore all installations of 9.2.x should be upgraded when possible. When we release a new version of Rudder it has been thoroughly tested, and we consider the release enterprise-ready for deployment.
+
 == system-updates-9.2.1-1.18 (2026-11-04)
 
 === Changes
